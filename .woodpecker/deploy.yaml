@@ -75,7 +75,7 @@ steps:
     environment:
       npm_config_update_notifier: "false"
     commands:
-      - npm install --global --silent prettier@3.9.10
+      - npm install --global --silent prettier@3.10.1
       # Advisory on push and on Sveltia CMS pull requests (cms/... branches):
       # the CMS single-quotes YAML strings that Prettier would double-quote,
       # and a style nit shouldn't block publishing. Other pull requests still
