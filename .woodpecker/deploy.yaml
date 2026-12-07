@@ -63,7 +63,7 @@ steps:
       - sh .woodpecker/scripts/lint.sh yaml
 
   - name: Lint JSON
-    image: &alpine_image docker.io/library/alpine:3.24
+    image: &alpine_image docker.io/library/alpine:3.25
     depends_on: []
     commands:
       - apk add --no-cache -q jq
