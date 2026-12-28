@@ -70,7 +70,7 @@ steps:
       - sh .woodpecker/scripts/lint.sh json
 
   - name: Check formatting
-    image: docker.io/library/node:24-alpine
+    image: docker.io/library/node:26-alpine
     depends_on: []
     environment:
       npm_config_update_notifier: "false"
